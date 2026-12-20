@@ -14,7 +14,7 @@ Unraid&amp;amp;CloudDrive&#x4F7F;&#x7528;&#x7B54;&#x7591;&#x56E2;&#x8D2D;&#x8BF7
   <Category>Cloud:</Category>
   <WebUI>http://[IP]:[PORT:19798]</WebUI>
   <TemplateURL/>
-  <Icon>https://www.clouddrive2.com/img/clouddrive-512.png</Icon>
+  <Icon>https://raw.githubusercontent.com/cloud-fs/unraid-templates/main/images/clouddrive-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
